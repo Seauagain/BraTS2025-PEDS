@@ -16,6 +16,8 @@ to enhance Swin UNETR’s generalization on pediatric dataset.
 tissue contours from high-frequency texture details.
 
 ## News
+🚩[**2025.12**] Our team received an officially issued electronic certificate.
+
 🚩[**2025.11**] The source code of our solution has been released.
 
 🚩[**2025.10**] Our solution achieves **🥇rank 1st** in the
